@@ -1,0 +1,10 @@
+{
+  "/api/exhibitions/[id]/route": "app/api/exhibitions/[id]/route.js",
+  "/icon.png/route": "app/icon.png/route.js",
+  "/api/exhibitions/route": "app/api/exhibitions/route.js",
+  "/admin/exhibitions/[exhibitionId]/page": "app/admin/exhibitions/[exhibitionId]/page.js",
+  "/admin/exhibitions/page": "app/admin/exhibitions/page.js",
+  "/admin/exhibitions/new/page": "app/admin/exhibitions/new/page.js",
+  "/admin/messages/page": "app/admin/messages/page.js",
+  "/admin/biography/page": "app/admin/biography/page.js"
+}
